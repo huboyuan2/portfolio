@@ -15,7 +15,7 @@ The main game scene is: \Assets\Scenes\SampleScene.unity
 
 ## Game Demo Video
 
- [Game Demo Video](https://a.unity.cn/client_api/v1/buckets/24b1eaa0-ff82-4c2e-8cb8-34692c4d352c/content/paraland.mp4)
+ [Game Demo Video](https://huboyuan2.github.io/portfolio/media/paraland.mp4)
 
 ## WebGL Game Playable Demo
  [WebGL Game demo page](https://huboyuan2.github.io/paralanddemo/)
